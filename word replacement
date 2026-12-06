@@ -1,0 +1,64 @@
+def replace_word(text):
+    funny_words={
+        'school':'jail',
+        'teacher':'duble',
+        'hate':'late',
+        'nice':'not wise',
+        'home':'dorm',
+        'pencile':'cancel',
+        'exam':'ex',
+        'late':"gate",
+        'friend':'sheep',
+        'crush':'crushing candy',
+        'mom':'don',
+        'nothing':'everything',
+        'hello':'yellow',
+        'world':'hell',
+        'python':'loving tom',
+        'like': 'mike',
+        'movie':'desi kudi',
+        'homework':'samosa on work',
+        'coding':'loving hobby',
+         'aap':'thu'
+    }
+
+    special_num={
+        '0':'@',
+        '1':'cake',
+        '2':'go go',
+        '3':'#',
+        '4':'🧖🏽~'
+        ,'5':'🖖🏿',
+        '6':'🙌🏿',
+        '7':'-',
+        '8':'𓀀',
+        '9':'?'
+    }
+
+    words=text.split()
+    new_words=[]
+
+    for word in words:
+        if word in funny_words:
+            new_words.append(funny_words[word])
+
+        elif word in special_num:
+            new_words.append(special_num[word])
+
+        else:
+            new_words.append(word)
+
+    return ' '.join(new_words)
+
+
+
+
+
+
+
+
+print('Word Replacement')
+print('-'*30)
+
+user_text=input('write something: ').lower()
+print(replace_word(user_text))
